@@ -1,6 +1,6 @@
 ### **# Welcome to the Astronomy---Data-Science wiki!**  
 
-=>Exploring these questions and topics will provide a solid foundation for my research project on exoplanet detection and guide you in understanding the complexities and intricacies of the field.  
+=>Exploring these questions and topics will provide a solid foundation for my research project on exoplanet detection and guide me in understanding the complexities and intricacies of the field.  
 ***
 
 
